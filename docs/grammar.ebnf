@@ -1,0 +1,47 @@
+
+(* Batch 20.6 additions: optional class type parameters after class name,
+   and explicit type arguments after the class name in new expressions. *)
+class_type_parameters = "of", "type", identifier, [ "as", type ], { "next", identifier, [ "as", type ] } ;
+class_type_arguments = "of", "type", type, { "next", type } ;
+
+(* Batch 21 extensions: list/map literals optionally accept 'of' 'type' type-name ['with']; parent names optionally accept 'of' 'type' type-name {'next' type-name}; generic constraints accept class identifiers; classof is a prefix expression. *)
+
+(* Batch 22 additions *)
+object-expression = ("copyof" | "membersof" | "parents"), expression ;
+dispose-statement = "dispose", expression, NEWLINE ;
+
+(* Batch 23 prefix expressions, same precedence as copyof *)
+memory-prefix = ( "deepcopyof" | "storageof" ), expression ;
+
+(* Batch 24 memory expressions *)
+memory-expression = "memorylive" | "memorytotal" | "reclaim" ;
+
+packed-expression = ( "packbinary" | "unpackbinary" ), expression, "with", expression ;
+
+(* Batch 27 *)
+native-expression = "nativecall", expression, "with", expression ;
+
+(* Batch 28 extensions *)
+concurrency-expression = "atomic" expression | "atomicread" expression | "atomicadd" expression "with" expression | "spawn" expression "with" expression | "awaitworker" expression ;
+synchronized-statement = "synchronized" expression suite ;
+
+string-operation = "stringop", expression, "with", expression ;
+
+file-operation = "fileop", expression, "with", expression ;
+
+time-operation = "timeop", expression, "with", expression ;
+
+(* Batch 34: network expression *)
+network-expression = "netop", expression, "with", expression ;
+
+crypto-expression = "cryptoop", expression, "with", expression ;
+
+(* Batch 36: dbop expression follows the same syntax as cryptoop. *)
+
+os-expression = "osop", expression, "with", expression ;
+
+(* Batch 38: additional statements *)
+import-statement = "import", TEXT, "as", ID, NEWLINE ;
+export-statement = "export", ID, NEWLINE ;
+
+log-statement = "log", identifier, "with", expression ;

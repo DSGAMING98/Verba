@@ -1,0 +1,9 @@
+class BankAccount
+    private let balance as integer be 0
+    public define deposit with amount as integer
+        let self balance be self balance plus amount
+    public define getBalance returns integer
+        return self balance
+let account be new BankAccount
+call account deposit with 500
+say call account getBalance

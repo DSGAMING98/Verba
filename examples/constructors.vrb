@@ -1,0 +1,13 @@
+class Person
+    let age as integer be 0
+    static let count as integer be 0
+    constructor with age as integer default 19
+        let self age be age
+        let Person count be Person count plus 1
+    static define total returns integer
+        return Person count
+let p be new Person
+let q be new Person with 25
+say p age
+say q age
+say call Person total

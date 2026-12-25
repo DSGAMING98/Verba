@@ -1,0 +1,8 @@
+let n be 5
+let result be 1
+while n above 0
+    let result be result times n
+    let n be n minus 1
+say result
+repeat 3 times
+    say text Verba end text

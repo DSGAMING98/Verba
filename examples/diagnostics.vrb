@@ -1,0 +1,3 @@
+log info with text Starting end text
+let answer be 40 plus 2
+say answer

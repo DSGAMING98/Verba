@@ -1,0 +1,4 @@
+# Bytecode v1
+Stack machine contract (execution pending): CONST and LOAD push one value; STORE and PRINT pop one; BINARY pops right then left and pushes a result; UNARY replaces the top; ASSERT pops one; JUMP changes the instruction pointer; JUMP_FALSE pops a boolean and branches when false; HALT ends execution. Runtime operator semantics must match the AST engine. Each instruction contains numeric opcode, operand or null, source line and column. The compiler patches forward branches and tracks nested loop targets. No untrusted bytecode loading is supported yet.
+
+Batch 45 adds optional single-pass constant folding for integer plus, minus and times (operands at most 256 bits), preserving branch entry points and relocating absolute jumps. Unused constants are removed. Runtime faults for other operations remain runtime faults. Optimized instruction counts and budget exhaustion can differ. Format version remains 1.

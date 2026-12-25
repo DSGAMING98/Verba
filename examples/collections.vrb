@@ -1,0 +1,19 @@
+let values be list 5 next 1 next 4 next 2 next 3 end list
+let n be length of values
+repeat n times
+    let i be 0
+    while i below n minus 1
+        let j be i plus 1
+        let a be item i in values
+        let b be item j in values
+        if a above b
+            put b at i in values
+            put a at j in values
+        let i be i plus 1
+say values
+let index be 0
+for each value in values
+    if value equals 4
+        say index
+        break
+    let index be index plus 1

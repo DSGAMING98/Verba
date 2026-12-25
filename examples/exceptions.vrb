@@ -1,0 +1,10 @@
+try
+    throw NetworkError with text Connection failed
+catch as NetworkError message
+    say message
+finally
+    say text Cleanup complete
+try
+    assert false
+catch as AssertionError message
+    say message

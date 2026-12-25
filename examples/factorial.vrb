@@ -1,0 +1,5 @@
+define factorial with n
+    if n below 2
+        return 1
+    return n times call factorial with n minus 1 end call
+say call factorial with 5 end call

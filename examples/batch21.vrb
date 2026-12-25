@@ -1,0 +1,13 @@
+class Base of type T
+    define echo with x as T returns T
+        return x
+class Child of type U extends Base of type U
+    define operatorPlus with x as integer returns integer
+        return x plus 1
+let a be new Child of type integer
+say call a echo with 42
+say a plus 2
+say classof a
+let values be list of type integer with 1 next 2
+append 3 to values
+say values

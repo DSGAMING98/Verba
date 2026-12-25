@@ -1,0 +1,18 @@
+define add with a as integer and b as integer default 10 returns integer
+    return a plus b
+say add of 5
+say call add with b as 7 next a as 3
+
+define total with rest values as integer returns integer
+    let result be 0
+    for each value in values
+        increase result by value
+    return result
+say call total with 1 next 2 next 3
+
+define describe with value as integer
+    return text Whole number
+overload describe with value as string
+    return text Text value
+say describe of 5
+say call describe with text Hello

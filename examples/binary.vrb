@@ -1,0 +1,7 @@
+let b be buffer 4
+unsafe
+    let p be pointer b at 0
+    writebinary p with 258 at 2
+    say readbinary p at 2
+say b
+say binarylength b

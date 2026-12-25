@@ -1,0 +1,4 @@
+let a be atomic 0
+let w be spawn text say atomicadd shared with 7 end text with a
+say awaitworker w
+say atomicread a

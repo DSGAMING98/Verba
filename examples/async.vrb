@@ -1,0 +1,4 @@
+let c be channel 2
+let w be async text say send shared with 42 end text with c
+say receive c
+say await w

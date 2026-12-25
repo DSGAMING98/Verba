@@ -1,0 +1,5 @@
+let result be 10 plus 20 times 3
+say result
+say group 10 plus 20 end group times 3
+say false and missing
+say text Hello end text plus text Verba end text

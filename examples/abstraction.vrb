@@ -1,0 +1,13 @@
+interface Speaker
+    abstract speak returns string
+trait Greeting
+    define greet returns string
+        return text Hello
+abstract class Animal
+    abstract speak returns string
+class Dog extends Animal implements Speaker uses Greeting
+    override speak returns string
+        return text Woof
+let dog be new Dog
+say call dog speak
+say call dog greet

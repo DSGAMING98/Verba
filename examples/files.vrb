@@ -1,0 +1,3 @@
+say fileop text write end text with list text hello.txt end text next text Hello Verba end text
+say fileop text read end text with list text hello.txt end text
+say fileop text jsonencode end text with list list 1 next 2

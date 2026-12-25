@@ -1,0 +1,7 @@
+say dbop text open end text with empty list
+say dbop text execute end text with list text CREATE TABLE users (name TEXT) end text next empty list
+say dbop text begin end text with empty list
+say dbop text execute end text with list text INSERT INTO users VALUES (?) end text next list text Verba end text
+say dbop text commit end text with empty list
+say dbop text query end text with list text SELECT name FROM users end text next empty list
+say dbop text close end text with empty list
