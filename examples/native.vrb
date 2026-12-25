@@ -1,0 +1,4 @@
+unsafe
+    say nativecall text abs end text with list negative 7
+    say nativecall text sqrt end text with list 81
+    say nativecall text pow end text with list 2 next 3

@@ -1,0 +1,13 @@
+say 2 power 8
+say 5 bit xor 3
+say shift 5 left by 2
+let numbers be list 1 next 5 next 9
+say numbers contains 5
+say choose true then 42 else 0
+match 2
+    case 1
+        say text Start
+    case 2
+        say text Settings
+    otherwise
+        say text Invalid choice

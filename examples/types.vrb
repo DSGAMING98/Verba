@@ -1,0 +1,9 @@
+constant pi as decimal be 3 point 14159
+let score as integer be 95
+increase score by 5
+say score
+say typeof pi
+say cast integer of text 42
+let flexible be true
+let flexible be text Hello
+say typeof flexible

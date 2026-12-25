@@ -1,0 +1,7 @@
+let original be list 1 next 2
+let duplicate be deepcopyof original
+append 3 to duplicate
+say original
+say duplicate
+say storageof original
+say storageof 42

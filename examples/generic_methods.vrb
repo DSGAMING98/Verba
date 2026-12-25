@@ -1,0 +1,4 @@
+class Tools
+    static define identity of type T with x as T returns T
+        return x
+say call Tools identity with 42

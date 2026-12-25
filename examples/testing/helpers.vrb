@@ -1,0 +1,3 @@
+define double with x
+    return x times 2
+export double

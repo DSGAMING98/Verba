@@ -1,0 +1,6 @@
+own original be 42
+move original to current
+borrow mutable current
+    writeloan current be 43
+borrow current
+    say readloan current

@@ -1,0 +1,14 @@
+class Animal
+    protected let age be 2
+    define speak
+        return text Animal
+    define sound
+        return call self speak
+class Dog extends Animal
+    override speak
+        return text Woof
+    define getAge
+        return self age
+let dog be new Dog
+say call dog sound
+say call dog getAge

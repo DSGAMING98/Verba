@@ -1,0 +1,12 @@
+let values be list 1 next 2 next 3 next 4
+let double be lambda with x returns x times 2
+let even be lambda with x returns x mod 2 equals 0
+let add be lambda with a and b returns a plus b
+say transform values using double
+say select values using even
+say fold values using add with 0
+let increment be lambda with x returns x plus 1
+let combined be compose increment using double
+say combined of 5
+let addTen be partial add using 10
+say addTen of 7

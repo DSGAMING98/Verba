@@ -1,0 +1,5 @@
+let values be list 258 next 7
+let widths be list 2 next 1
+let bytes be packbinary values with widths
+say bytes
+say unpackbinary bytes with widths

@@ -1,0 +1,11 @@
+define fib with n
+    if n below 2
+        return n
+    return call fib with n minus 1 end call plus call fib with n minus 2 end call
+say call fib with 10 end call
+
+define gcd with a and b
+    if b equals 0
+        return a
+    return call gcd with b next a mod b end call
+say call gcd with 48 next 18 end call

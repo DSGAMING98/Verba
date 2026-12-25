@@ -1,0 +1,4 @@
+let secret be 7
+define add with x
+    return x plus secret
+export add

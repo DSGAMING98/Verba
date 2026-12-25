@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "packages": [
+    {
+      "files": {
+        "math.vrb": "c42a1bd5e94ced7033c8107af88b1822ba6c976b19fb0292f53703e1d702186e"
+      },
+      "manifest_sha256": "b0a056b33cafaf5b96fef0c77e03e125d1fcdd2aee75949f034acc50836d0639",
+      "name": "math",
+      "version": "1.0.0"
+    }
+  ],
+  "project": "demo",
+  "version": "1.0.0"
+}

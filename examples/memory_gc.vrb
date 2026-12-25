@@ -1,0 +1,5 @@
+let values be list 1 next 2
+say memorylive
+say memorytotal
+say reclaim
+say values

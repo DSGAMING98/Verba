@@ -1,0 +1,21 @@
+class Person
+    let name be text Unknown
+    let age as integer be 0
+    define introduce
+        say self name
+        say self age
+let person be new Person
+let person name be text Prajwal
+let person age be 19
+call person introduce
+class Counter
+    let count as integer be 0
+    define increaseCount with amount as integer default 1 returns integer
+        let self count be self count plus amount
+        return self count
+let counter be new Counter
+let other be new Counter
+say call counter increaseCount with 5
+say call counter increaseCount
+say other count
+say counter same as other

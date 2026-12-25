@@ -1,0 +1,12 @@
+generate numbers
+    let n be 0
+    while true
+        yield n
+        increase n by 1
+
+let sequence be call numbers
+let firstFive be take 5 of sequence
+say collect firstFive
+say advance sequence
+let values be range 1 through 5
+say comprehend x times 2 for x in values where x mod 2 equals 0

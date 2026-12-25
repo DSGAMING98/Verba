@@ -1,0 +1,10 @@
+let name be text Prajwal
+say join text Hello with name
+define square with n
+    return n times n
+say square of 5
+let values be list 1 next 2 next 3
+say values
+let count be 0
+increase count by 1
+say count

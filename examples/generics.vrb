@@ -1,0 +1,7 @@
+define identity of type T with value as T returns T
+    return value
+say identity of 42
+say identity of text Hello
+define double of type T as number with value as T returns T
+    return value plus value
+say double of 5

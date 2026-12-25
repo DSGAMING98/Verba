@@ -1,0 +1,7 @@
+class Echo of type T
+    define echo with x as T returns T
+        return x
+let a be new Echo of type integer
+let b be new Echo of type string
+say call a echo with 2
+say call b echo with text Hi

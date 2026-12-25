@@ -1,0 +1,6 @@
+say calculate text sqrt end text with list 81
+say calculate text mean end text with list 10 next 20 next 30
+say calculate text factorial end text with list 5
+let a be list 1 next 2
+let b be list 3 next 4
+say calculate text dot end text with list a next b
